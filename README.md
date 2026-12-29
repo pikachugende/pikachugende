@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tadeas.
 
-<!--
-**pikachugende/pikachugende** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building software that solves practical problems, especially when it brings together web development, local-first AI and real hardware.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [**Mnemo**](https://github.com/pikachugende/Mnemo) | A self-hosted audio memory prototype combining an ESP32-S3 wearable, Android app and local transcription backend. Currently an engineering MVP. |
+| [**CatchLogX**](https://github.com/georgernstgraf/CatchLogX) | Team diploma project for collecting and analysing fish survey data. My focus was frontend development and maintainable UI architecture. |
+| [**WebLLM Chat**](https://github.com/pikachugende/webllm) | A web-based LLM interface that runs models locally in the browser using WebGPU. |
+
+## Technologies I work with
+
+**Web:** TypeScript, React, Next.js  
+**Backend & data:** C# / .NET, Python, SQL, PostgreSQL  
+**Tools & hardware:** Git, Docker, ESP32
+
+I'm particularly interested in user-friendly applications, privacy-conscious AI and software that works beyond a demo.
